@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vandu Tech | Web Development & Digital Marketing Agency</title>
+  <meta name="description" content="Vandu Tech offers professional web development, SEO, and digital marketing services to help businesses grow online. Get a free consultation today." />
+  <meta name="keywords" content="Vandu Tech, Web Development, Digital Marketing, SEO Services, Website Design, Local SEO, Lucknow" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://vandutechofficial-hub.github.io/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Vandu Tech | Web Development & Digital Marketing Agency" />
+  <meta property="og:description" content="Smart web development, SEO, and digital growth solutions for modern businesses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vandutechofficial-hub.github.io/" />
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-dark: #1d4ed8;
+      --whatsapp: #16a34a;
+      --text: #334155;
+      --light: #f8fafc;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: var(--text);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    /* Header & Navbar */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s ease;
+      cursor: pointer;
+      border: none;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: #15803d;
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--white);
+      color: var(--white);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: var(--white);
+      padding: 96px 0;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(37, 99, 235, 0.2);
+      color: #93c5fd;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+      line-height: 1.2;
+      max-width: 800px;
+      margin: 0 auto 20px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      max-width: 640px;
+      margin: 0 auto 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background: var(--light);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 48px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: #64748b;
+    }
+
+    /* Grid Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    /* Why Us */
+    .features-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-box {
+      background: var(--white);
+      border-left: 4px solid var(--accent);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .feature-box h3 {
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    /* Contact Form */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact-info h3 {
+      color: var(--primary);
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+    }
+
+    .contact-info p {
+      margin-bottom: 14px;
+      color: #475569;
+    }
+
+    .contact-details {
+      list-style: none;
+      margin-top: 16px;
+    }
+
+    .contact-details li {
+      margin-bottom: 10px;
+      font-weight: 500;
+      color: var(--primary);
+    }
+
+    .contact-form {
+      background: var(--light);
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary);
+      color: #94a3b8;
+      text-align: center;
+      padding: 28px 0;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      nav ul {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">Vandu<span>Tech</span></a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="btn btn-primary">Get Free Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">Digital Marketing & Web Development Agency</span>
+        <h1>Smart Web & Digital Growth Solutions for Your Business</h1>
+        <p>Vandu Tech builds fast, SEO-ready websites and runs result-driven digital marketing campaigns to help your business attract more customers online.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/917985321488?text=Hello%20Vandu%20Tech%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Core Services</h2>
+          <p>Everything you need to build a strong online presence and generate consistent leads.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Custom Web Development</h3>
+            <p>Fast, mobile-responsive business websites, landing pages, and web applications built with clean code and modern UI.</p>
+          </article>
+          <article class="card">
+            <h3>Search Engine Optimization (SEO)</h3>
+            <p>Complete On-Page, Technical, and Off-Page SEO strategies to rank your website higher on Google and drive organic traffic.</p>
+          </article>
+          <article class="card">
+            <h3>Social Media & Paid Ads</h3>
+            <p>Targeted Instagram, Facebook, and Google Ads campaigns designed to maximize ROI and bring qualified business leads.</p>
+          </article>
+          <article class="card">
+            <h3>Local SEO & Google Profile</h3>
+            <p>Optimize your Google Business Profile to rank in local map searches and turn nearby searches into paying customers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Vandu Tech?</h2>
+          <p>We focus on clean execution, transparent communication, and measurable business growth.</p>
+        </div>
+        <div class="features-list">
+          <div class="feature-box">
+            <h3>SEO-First Architecture</h3>
+            <p>Every website we build is structured for speed, mobile usability, and Google search indexing from day one.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Transparent Pricing</h3>
+            <p>Clear project packages with no hidden charges—tailored for startups, local businesses, and growing brands.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Fast Turnaround</h3>
+            <p>Streamlined development workflow so your business goes live quickly without compromising on quality.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Direct Support</h3>
+            <p>Quick and reliable support directly over WhatsApp and email whenever you need updates or guidance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Start Your Project Today</h2>
+          <p>Share your requirements and get a free consultation for your website or marketing campaign.</p>
+        </div>
+        <div class="contact-wrap">
+          <div class="contact-info">
+            <h3>Let's Grow Your Business Online</h3>
+            <p>Whether you need a brand-new business website, want to rank higher on Google, or need more leads through digital marketing, Vandu Tech is ready to help.</p>
+            <ul class="contact-details">
+              <li>Email: vandutech.official@gmail.com</li>
+              <li>WhatsApp / Phone: +91 79853 21488</li>
+              <li>Location: Lucknow, Uttar Pradesh, India (Serving Online Worldwide)</li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="whatsappForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service">
+                <option value="Website Development">Website Development</option>
+                <option value="SEO Optimization">SEO Optimization</option>
+                <option value="Digital Marketing / Ads">Digital Marketing / Ads</option>
+                <option value="Complete Package">Complete Website + Marketing</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" rows="3" placeholder="Tell us briefly about your business..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%;">Send Inquiry on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 <strong>Vandu Tech</strong>. All Rights Reserved. | Web Development & Digital Marketing</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var service = document.getElementById('service').value;
+      var message = document.getElementById('message').value.trim();
+      var text = "Hello Vandu Tech! My name is " + name + ". I am interested in " + service + ". Details: " + message;
+      var url = "https://wa.me/917985321488?text=" + encodeURIComponent(text);
+      window.open(url, "_blank");
+    });
+  </script>
+
+</body>
+</html>
